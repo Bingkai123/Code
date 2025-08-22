@@ -1,0 +1,225 @@
+<!DOCTYPE HTML>
+<HEAD>
+    <h1>Atribut HTML</h1>
+</HEAD>
+<Body>
+    <h3><a href="pages/index.html">Contoh pemakaian code</a></h3>
+    <h3><a href="../tutor.html">Macam Macam code</a></h3>
+    <h4>Abbreviation (Singkatan): <u>abbr (atau acronym) title=<q>(singkatan kata tsb)</q></u> kata <u>abbr</u> (<abbr title="Sekolah Menengah Dasar">SMP</abbr>)</h4>
+</Body>
+<!DOCTYPE html>
+<html>
+    <head>
+      <title>Contoh</title>  
+    </head>
+    <body>
+    <h3><a href="pages/index.html">Contoh pemakaian code</a></h3>
+    <h3><a href="../tutor.html">Macam Macam code</a></h3>
+    <!-- heading 1 <h> -->
+    <h1>Ini adalah judul</h1>
+    <h2>Ini adalah heading2</h2>
+    <h3>Ini adalah heading2</h3><h4>Ini adalah heading2</h4><h5>Ini adalah heading2</h5><h6>Ini adalah heading2</h6> 
+    <a href="index.html#resep">Spagetti</a>
+    <h1>Ucup dan otong</h1>
+    <!-- paragraf <p> -->
+    <!-- bold <b> -->
+    <!-- underline <u> -->
+    <p>nama saya <b>kembali</b> teman dari <u>agama</u> ambu <i>onemasi giat</i>hariapa.</p>
+
+    <!-- superscript<sup> dan subscript <sub>-->
+    <p>E = MC<sup>2</sup>. Carbon dioxide atau CO<sub>2</sub>.</p>
+    <!-- baris kosong yang lebih dari satu spasi akan tetap dianggap satu spasi -->
+     <h4>baris kosong yang lebih dari satu spasi akan tetap dianggap satu spasi</h4>
+
+    <p>Interesting article</p>
+       
+    <p>Interesting    article</p>
+    <p>Interesting 
+        
+        
+    article</p>
+<h4>Line</h4>
+    <!-- Line Breaks <br> -->
+    <!-- Horizontal Rules <hr> -->
+    <p>Daun <br/>dapat diartikan sebagai tempat metamirfosis</p>
+     <p><b>Ucup</b> dan <b>Otong</b> adalah dua orang teman sejati. mereka satu sekolah.</p>         <p><b>Ucup</b> Ucup berumur 12 tahun</p>
+    <hr/>
+     <p><b>Otong</b> Otong suka bermain bola</p>
+     <!-- Strong <strong>-->
+      <h4>perintah</h4>
+    <p>
+      <strong>Perhatian:</strong> Jangan buang sampah sembarangan
+    </p>
+
+    <!-- Emphasis <em>-->
+    <!-- Quote <q> -->
+     <p>Ini adalah tempat <em>nongkrong</em>, bukan tempat utk berantem. Bosku bilang, <q>Selalu jaga kesehatan</q></p>
+
+     <!-- blockquote <blockquote>-->
+      <blockquote>
+        Mensana incomrporesano,
+        Men ke sana, Women ke sono
+      </blockquote>
+    <h4><strong><b>Singkatan</b></strong></h4>
+    <!-- Abbreviation <abbr> -->
+    <p>Ucup sekolah di <abbr title="Sekolah Dasar">SD</abbr> merdeka</p>
+    <p><acronym title="National Aerounautics and Space Administration">NASA</acronym> Cabang garut</p>
+    <h6>Citation dan definisi</h6>
+    <!-- Citation(link) dan definisi <cite> dan <dfn>-->
+    <p>Harry potter - <cite>Order of Phenix</cite></p>
+    <p><dfn>Garut</dfn> adalah kota di JAbAr</p>
+    <!-- Coret<del> dan Underline<ins> -->
+    <p>Otong adalah ahli <del>tinju</del> <ins>Ksatria</ins>.</p>
+    <h4>List</h4>
+    <!-- List yg ada urutan (ordered list) <ol> -->
+    <ol><a id="resep">Spagetti</a>
+    <!-- List item <li>-->
+    <li>Paste 1 bungkus</li>
+    <li>daging 1 bungkus</li>
+    <li>Tomat 0,75kg</li>
+    <li>Paprika 0,75kg</li>
+    </ol>
+    <!-- List yg tak ada urutannya (Unordered list) <ul> -->
+      <p>
+        <ul>
+          <!-- List item <li>-->
+            <li>Bawang merah 2 siung</li>
+            <li>Bawang putih 2 siung</li>
+            <li>bumbu dapur</li>
+        </ul>
+    <!-- Definition list,term,description <di>,<dt>,<dd> -->
+      <di>
+        <dt>Siapkan Pasta</dt>
+        <dd>Rebuslah hingga matang mendidih</dd>
+      <dt>Tiriskan</dt>
+      <dd>Jika spaghetti sudah matang</dd>
+      </di>
+      </p><h4>Link</h4>
+      <!-- hyperlink <a href="(link yg dituju atau email)"> -->
+        <!-- link daftar isi <a id="(link yg dituju)#(subbab g dituju)"> Catatan: harus ada code <a id="(subbab yg dituju)"-->
+      <p>Tekan ini!</p>
+
+     <a href="https://www.Google.com">Google</a>  
+     <p>
+
+    <i>
+      <a href="bingkai.wening12@smp.belajar.id">Hubungi orang ini</a></i></p> 
+    <ul>Link ke halaman sendiri
+      <li><a href="../tutor.html">Jika lo blom bisa coding, tekan ini!</a></li>
+    </ul>
+     <h3>html atribut(a ab="b")</h3>
+     <!-- Atur paragraf <p align="Justify/right/left/" -->
+     <p align="Justify">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+     <p align="right">The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32 and 1.10.33 from "de Finibus Bonorum et Malorum" by Cicero are also reproduced in their exact original form, accompanied by English versions from the 1914 translation by H. Rackham.</p>
+     <h4>Tabel</h4>
+     <h5>Standar</h5>
+     <!-- ketik "table" lalu klik enter-->
+<!-- border tabel <table border="1" -->
+     <table border="1">
+<!-- <tr> baris (line) nambah ke bawah -->
+<!-- <td> (data) kolom nambah ke samping -->
+  <!-- <th> header (bold)paling atas atau paling samping -->
+    
+    <tr>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>2</td>
+      <td>3</td>
+    </tr>
+     </table>
+     <h5>Dgn Header utk Jadwal</h5>
+     <table>
+      <tr>
+        <th>Senin</th>
+        <td>10.00</td>
+        <td>13.00</td>
+        <td>16.00</td>
+      </tr>
+      <tr>
+        <th>Selasa</th>
+        <td>10.00</td>
+        <td>13.00</td>
+        <td>16.00</td>
+      </tr>
+     </table>
+     <table border="1">
+      <th>senin</th>
+      <th>selasa</th>
+      <tr>
+        <td>10:00</td>
+        <td>12:00</td>
+      </tr>
+     </table>
+     <h5>Dgn kotak kosong</h5>
+     <table border="1">
+      <tr>
+      <th></th>
+      <th>Senin</th>
+      </tr>
+      <tr>
+<th>10.00</th>
+<td>Masak</td></tr>
+<tr>   
+<th>12.00</th>
+<td>Salat</td>   </tr></table>
+<h5>Alokasi kolom</h5>
+<table border="1">
+  <tr>
+<th></th>
+<th>Selasa</th>
+<th>Rabu</th>
+</tr>
+<!-- Dua kolom satu jadwal <td colspan="2"> -->
+  <!-- Dua baris satu jadwal <td rowspan="2"> -->
+<tr>
+  <th>9.00</th>
+  <td>Mtk</td>
+  <td>IPA</td>
+</tr>
+  <tr>
+  <th rowspan="2">10.00</th>
+  <td colspan="2">Makan siang</td>
+</tr>
+<tr>
+  <td colspan="2">Salat</td>
+</tr>
+</table>
+
+     </table>
+</html>
+<!DOCTYPE html>
+<html>
+    <head><h1>Codenya apa?</h1></head>
+    <body>
+    <h3><a href="pages/index.html">Contoh pemakaian code</a></h3>
+    <h3><a href="../atributhtml.html"><a id="atribut"></a>Khusus atribut HTML</a></h3>
+    <h1>kata harus dimulai dengan < dan diakhiri ></h1>
+    <h1>sebelum <u>html</u> tulis <u>!DOCTYPE html</u></h1>
+    <h1>setelah <u>html</u> buat <u>head</u> lalu <u>body</u></h1>
+    <h3>Judul bagian 1-6: <u>h1, h2, h3, h4, h5, h6.</u></h3>
+    <h3>Paragraf: <u>p</u></h3>
+    <h3>Tebal: <u>b</u> atau <u>strong</u></h3>
+    <h3>Cetak Miring: <u>i</u> atau <u>em</u></h3>
+    <h3>Garis bawah: <u>u</u> atau <u>ins</u></h3>
+    <h3>superscript: <u>sup</u>(2<sup>2</sup>)</h3>
+    <h3>subscript: <u>sub</u>(O<sub>2</sub>)</h3>
+    <h4>baris kosong yang lebih dari satu spasi akan tetap dianggap satu spasi</h4>
+    <h3>Line breaks: <U>br</U>(Daun br <br> berfungsi sebagai tempat metamorfosis)</h3>
+    <h3>Horizontal rules: <u>hr</u> <br> 
+    (Page 1 <br> kop surat hr <hr> Page 2 <br> isi)</h3> <br>
+    <h4>Kutipan (Quote): <u>q</u>(Kataku,<q>Jangan lupa makan!</q>)</h4>
+    <h4>Blockquote (Awal paragraf): <u>blockquote</u>(<blockquote>Awalan paragraf</blockquote>)</h4>
+    <h4>Abbreviation (Singkatan): <a href="tutor.html#atribut">Lihat atribut!</a> <u>abbr (atau acronym) title=<q>(singkatan kata tsb)</q></u> kata <u>abbr</u> (<abbr title="Sekolah Menengah Dasar">SMP</abbr>)</h4>
+    <h4>Citation (link): <u>cite</u>(HP-<cite>OoP</cite>)</h4>
+    <h4>Definisi: <u>dfn</u> (<dfn>Garut</dfn> adalah kota)</h4>
+    <h4>kata Coret: <u>del</u> (<del>100h</del>50h)</h4>
+    <h4>List yg ada urutan (ordered list):<u>oi</u></h4>
+    <h4>List item: <u>li</u> (<oi>oi Spagetti<li>li Pasta</li><li>li Daging</li><li>li Tomat</li>oi</oi>)</h4>
+    <h4>List yg tak ada urutannya (Unordered list): <u>ul</u>(<ul>ul Pelajaran<li>li Mtk</li><li>li IPA</li><li>li IPS</li>ul</ul>)</h4>
+
+    </body>
+</html>
